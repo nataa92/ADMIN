@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SMK Skill Station - Sistem Inventaris SMK</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!--Header-->
+    <header>
+        <h1>Halaman Admin Panel</h1>
+        <nav>
+            <a href="index1.html" class="active">Beranda</a>
+            <a href="rpl.html">RPL</a>
+            <a href="tjkt.html">TJKT</a>
+            <a href="dkv.html">DKV</a>
+            <a href="bc.html">BC</a>
+            <a href="#" id="logoutBtn">Logout</a>
+           
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Sistem Inventaris Terpadu untuk 4 Jurusan Unggulan</h2>
+            <p>RPL, TJKT, DKV, dan Broadcasting</p>
+            
+        </section>
+
+<section class="depertements">
+    <h3>Program Keahlian</h3>
+    <div class="depertement-grid">
+       <div class="depertement-card" onclick="location.href='rpl.html'">
+            <h4>RPL</h4>
+            <p>Rekayasa Perangkat Lunak</p>
+            <p id="rpl-count">127 Item</p>
+       </div>
+       <div class="depertement-card" onclick="location.href='tjkt.html'">
+            <h4>TJKT</h4>
+            <p>Teknik Jaringan Komputer & Telekomunikasi</p>
+            <p id="tjkt-count">98 Item</p>
+       </div>
+        <div class="depertement-card" onclick="location.href='dkv.html'">
+            <h4>DKV</h4>
+            <p>Desain Komunikasi Visual</p>
+            <p id="dkv-count">130 Item</p>
+       </div>
+       <div class="depertement-card" onclick="location.href='bc.html'">
+            <h4>BC</h4>
+            <p>Broadcasting</p>
+            <p id="bc-count">56 Item</p>
+       </div>
+    </div>
+</section>        
+    </main>
+
+    <!--Footer-->
+    <footer>&copy; 2025 Sistem Absensi Sekolah</footer>
+    <script src="js/script.js"></script>
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

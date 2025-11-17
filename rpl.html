@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RPL - Rekayasa Perangkat Lunak | SMK Skill Station</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>SMK Skill Station</h1>
+        <nav>
+            <a href="index1.html">Beranda</a>
+            <a href="rpl.html" class="active">RPL</a>
+            <a href="tjkt.html">TJKT</a>
+            <a href="dkv.html">DKV</a>
+            <a href="bc.html">BC</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inventory-section">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                <div>
+                    <h2>Inventaris Jurusan RPL</h2>
+                    <p id="totalItems">127 Item</p>
+                </div>
+                <button id="addItemBtn" class="detail-btn" style="background-color: #28a745;">+ Tambah Item</button>
+            </div>
+
+            <input type="text" id="searchInput" placeholder="Cari inventaris..." />
+
+            <div class="inventory-grid" id="inventory-grid">
+                <!-- Items will be dynamically generated here -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Add/Edit Item -->
+    <div id="itemModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modalTitle">Tambah Item Baru</h3>
+            <form id="itemForm">
+                <div style="margin-bottom: 1rem;">
+                    <label for="itemName">Nama Item:</label>
+                    <input type="text" id="itemName" required style="width: 100%; padding: 0.5rem; margin-top: 0.3rem;">
+                </div>
+
+                <div style="margin-bottom: 1rem;">
+                    <label for="itemCategory">Kategori:</label>
+                    <select id="itemCategory" required style="width: 100%; padding: 0.5rem; margin-top: 0.3rem;">
+                        <option value="Hardware">Hardware</option>
+                        <option value="Software">Software</option>
+                        <option value="Furniture">Furniture</option>
+                        <option value="Equipment">Equipment</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div style="margin-bottom: 1rem;">
+                    <label for="itemQuantity">Jumlah:</label>
+                    <input type="number" id="itemQuantity" required min="1" style="width: 100%; padding: 0.5rem; margin-top: 0.3rem;">
+                </div>
+
+                <div style="margin-bottom: 1rem;">
+                    <label for="itemStatus">Status:</label>
+                    <select id="itemStatus" required style="width: 100%; padding: 0.5rem; margin-top: 0.3rem;">
+                        <option value="Available">Available</option>
+                        <option value="Not Available">Not Available</option>
+                        <option value="Maintenance">Maintenance</option>
+                        <option value="Damaged">Damaged</option>
+                    </select>
+                </div>
+
+                <div style="margin-bottom: 1rem;">
+                    <label for="itemCondition">Kondisi:</label>
+                    <select id="itemCondition" required style="width: 100%; padding: 0.5rem; margin-top: 0.3rem;">
+                        <option value="Good">Good</option>
+                        <option value="Fair">Fair</option>
+                        <option value="Poor">Poor</option>
+                        <option value="Damaged">Damaged</option>
+                    </select>
+                </div>
+
+                <div style="margin-bottom: 1rem;">
+                    <label for="itemDescription">Deskripsi:</label>
+                    <textarea id="itemDescription" style="width: 100%; padding: 0.5rem; margin-top: 0.3rem; height: 80px;"></textarea>
+                </div>
+
+                <div style="text-align: right;">
+                    <button type="button" id="cancelBtn" class="detail-btn" style="background-color: #6c757d; margin-right: 0.5rem;">Batal</button>
+                    <button type="submit" class="detail-btn" style="background-color: #007bff;">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>SMK Skill Station &copy; 2025 - Sistem Inventaris SMK</p>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/inventory.js"></script>
+</body>
+</html>
